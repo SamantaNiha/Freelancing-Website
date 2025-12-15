@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inquiry Form – BlockFreelance</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+    <a href="index.html" class="site-title">BlockFreelance</a>
+</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.php">Products/Services</a>
+    </nav>
+
+    <div class="header-buttons">
+        <a href="login.html" class="login" id="login-btn">Log In</a>
+        <a href="signup.html" class="signup" id="signup-btn">Sign Up</a>
+        <a href="logout.php" class="logout" id="logout-btn" style="display:none;">Log Out</a>
+    </div>
+</header>
+
+<section class="content">
+    <h2>Contact Us</h2>
+
+    <form action="submit_inquiry.php" method="post">
+        <label>Full Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Email Address:</label>
+        <input type="email" name="email" required>
+
+        <label>You Are A:</label>
+        <select name="user_type" required>
+            <option value="">-- Select --</option>
+            <option value="Freelancer">Freelancer</option>
+            <option value="Client">Client</option>
+            <option value="Both">Both</option>
+        </select>
+
+        <label>Your Message:</label>
+        <textarea name="message" required></textarea>
+
+        <button type="submit" class="btn">Submit Inquiry</button>
+    </form>
+</section>
+<footer>
+    Copyright © 2025 BlockFreelance by Samanta
+</footer>
+
+</body>
+</html>
